@@ -1,0 +1,248 @@
+.login-container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(320px, 430px) minmax(280px, 520px);
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: 32px;
+  background:
+    linear-gradient(120deg, rgba(31, 81, 63, 0.92), rgba(20, 55, 43, 0.94)),
+    url("https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=80") center/cover;
+}
+
+.login-card,
+.login-status-panel {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  box-shadow: var(--shadow-lg);
+  animation: fadeInSlideUp 0.45s ease both;
+}
+
+.login-card {
+  width: 100%;
+  padding: 34px;
+  background: rgba(255, 255, 255, 0.98);
+}
+
+.login-header {
+  margin-bottom: 28px;
+}
+
+.brand-mark {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #FFFFFF;
+  font-weight: 900;
+}
+
+.login-header h1 {
+  margin-bottom: 8px;
+  font-size: 2rem;
+}
+
+.login-header p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 750;
+}
+
+.form-group input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: var(--text);
+  font-size: 0.94rem;
+}
+
+.form-group input:not([type="checkbox"]):focus {
+  outline: 3px solid rgba(64, 145, 108, 0.14);
+  border-color: var(--accent);
+}
+
+.password-input-group {
+  position: relative;
+}
+
+.password-input-group input {
+  padding-right: 76px;
+}
+
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #EEF5F1;
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.form-group.checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 9px;
+}
+
+.form-group.checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+}
+
+.form-group.checkbox label {
+  font-weight: 650;
+}
+
+.error-message {
+  padding: 10px 12px;
+  border-left: 4px solid var(--danger);
+  border-radius: 8px;
+  background-color: #FFF1F0;
+  color: var(--danger);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #FFFFFF;
+  font-weight: 850;
+}
+
+.login-btn:hover:not(:disabled) {
+  background: var(--primary-dark);
+  box-shadow: 0 12px 24px rgba(31, 81, 63, 0.2);
+}
+
+.login-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+
+.demo-credentials {
+  margin-top: 22px;
+  padding: 16px;
+  border: 1px solid #CFE3D8;
+  border-radius: 8px;
+  background-color: #F2FAF6;
+  color: var(--text);
+  font-size: 0.86rem;
+}
+
+.demo-credentials p {
+  margin-top: 4px;
+}
+
+.demo-credentials .demo-text {
+  margin: 0 0 8px;
+  font-weight: 850;
+}
+
+.demo-credentials code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background-color: #E6F3EC;
+  color: var(--primary);
+  font-family: "Cascadia Mono", Consolas, monospace;
+}
+
+.login-status-panel {
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+  backdrop-filter: blur(12px);
+}
+
+.login-status-panel .section-eyebrow,
+.login-status-panel h2,
+.login-status-panel p {
+  color: #FFFFFF;
+}
+
+.login-status-panel h2 {
+  max-width: 440px;
+  margin-top: 10px;
+  font-size: 2rem;
+}
+
+.route-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.route-summary div {
+  padding: 16px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.route-summary span {
+  display: block;
+  font-size: 1.55rem;
+  font-weight: 900;
+}
+
+.route-summary p {
+  margin-top: 2px;
+  font-size: 0.82rem;
+  opacity: 0.86;
+}
+
+@media (max-width: 900px) {
+  .login-container {
+    grid-template-columns: minmax(0, 430px);
+  }
+
+  .login-status-panel {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .login-container {
+    align-items: stretch;
+    padding: 18px;
+  }
+
+  .login-card {
+    padding: 24px;
+  }
+
+  .login-header h1 {
+    font-size: 1.7rem;
+  }
+}

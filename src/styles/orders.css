@@ -1,0 +1,121 @@
+.orders-page {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bg);
+}
+
+.orders-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.orders-summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  padding: 24px;
+  margin-bottom: 22px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.orders-summary h2 {
+  margin-top: 6px;
+  max-width: 680px;
+  font-size: 1.65rem;
+  line-height: 1.25;
+}
+
+.orders-summary-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(92px, 1fr));
+  gap: 12px;
+  min-width: min(100%, 360px);
+}
+
+.orders-summary-metrics div {
+  padding: 14px;
+  border-radius: 8px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+}
+
+.orders-summary-metrics span {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.orders-summary-metrics p {
+  color: var(--text-light);
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+.order-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.order-filter-bar .filter-btn span {
+  display: inline-flex;
+  min-width: 22px;
+  height: 22px;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+  font-size: 0.78rem;
+}
+
+.order-filter-bar .filter-btn.active span {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+@media (max-width: 900px) {
+  .orders-summary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .orders-summary-metrics {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .orders-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .orders-content {
+    padding: 16px;
+  }
+
+  .orders-summary {
+    padding: 18px;
+  }
+
+  .orders-summary h2 {
+    font-size: 1.3rem;
+  }
+
+  .orders-summary-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .order-filter-bar .filter-btn {
+    flex: 1 1 calc(50% - 8px);
+    justify-content: center;
+  }
+}
